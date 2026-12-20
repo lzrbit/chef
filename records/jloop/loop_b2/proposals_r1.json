@@ -1,0 +1,123 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.8,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "复用已有底座，低成本检验适度缩放能否保住 +77 并降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "why": "用旧任务成功回合抑制遗忘，增加步数以补偿修复数据占比下降。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "why": "测试弱 KL 能否降低参数更新造成的漂移，并用额外步数争取维持 +77 的学习水平。",
+    "by": "agent"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.4,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用已有底座，以低成本检验进一步缩小 LoRA 改动能否保持 +40 学习并降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "在当前最佳缩放比例下加入旧任务成功回合，检验回放能否降低 ΔL 并保持学习门槛。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.05,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "KL=1 已明显压制学习，因此测试最弱 KL 与现有有效缩放的组合，寻找更温和的保留约束。",
+    "by": "agent"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.35,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用已有底座，检验比 alpha 0.5 更强的缩放能否保住学习门槛并进一步降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用已有 KL 底座，检验 KL 与缩放叠加后能否保住学习门槛并超过当前最优的遗忘表现。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "在当前最佳配置上加入旧任务成功回放，直接检验回放能否进一步降低遗忘且保持学习收益。",
+    "by": "agent"
+   }
+  ]
+ },
+ "plans": {
+  "libero_spatial_swap_0": "围绕已达到 +77 的配方，分别测试 LoRA 缩放、旧任务回放和弱 KL，寻找学习代理不低于 +77、ΔL 更小的配置。回放和 KL 配置适当增加步数，为保持学习效果留出余量。",
+  "libero_goal_swap_1": "以学习代理不低于 +40 为门槛，围绕现有 alpha=0.5 配置分别测试更小缩放、旧任务回放和弱 KL，寻找 ΔL 低于 0.1573 的配置。本轮保留默认学习率和步数，第二轮根据结果细调。",
+  "libero_object_swap_0": "用两个低成本缩放探针和一个回放探针，寻找学习代理不低于 +2、且 ΔL 低于 0.0243 的配置，为下一轮细化参数提供依据。"
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "round": 1,
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.7,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "jeba59f1e",
+    "why": "复用高学习底座，以较强缩放低成本检验能否接近学习门槛并明显降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "why": "p · lr 3e-04 × 2 steps · alpha 0.7 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.85,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j4eb0c01c",
+    "why": "复用同一底座，与 alpha 0.7 对照，寻找保留至少 +67 学习收益的缩放幅度。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "why": "p · lr 3e-04 × 2 steps · alpha 0.85 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j900d43ef",
+    "why": "在高学习配方上加入弱 KL，检验训练中约束能否降低遗忘并保住学习收益。",
+    "by": "agent"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.3,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j55c49cbd",
+    "why": "复用已有底座，低成本检验进一步缩小LoRA改动能否保住学习收益并降低ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "why": "p · lr 1e-04 × 1 steps · alpha 0.3 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jd1695227",
+    "why": "保持当前最佳配置的训练强度和缩放比例，单独检验旧任务成功回放能否改善学习与遗忘的权衡。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.5 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": 1.0,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jebc24ee9",
+    "why": "在当前最佳配置上加入中间尺度的ConSFT降权，检验减少高损失样本影响能否进一步降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": 1.0,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j7a04d11f",
+    "why": "p + consft 1 · lr 1e-04 × 1 steps · alpha 0.5 的底座",
+    "by": "base"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.2,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jecfe7229",
+    "why": "复用已有底座低成本测试更小缩放，检查能否在学习收益达标的同时进一步降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "why": "p · lr 1e-04 × 1 steps · alpha 0.2 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "jce274c18",
+    "why": "与已有强训练配置对照，检验旧任务成功回放能否降低遗忘并保留学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j258d371f",
+    "why": "保持强训练配方不变，检验双修复数据能否改善当前偏低且噪声较大的学习收益。",
+    "by": "agent"
+   }
+  ]
+ }
+}

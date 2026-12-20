@@ -1,0 +1,146 @@
+{
+  "a1": {
+    "agent": {
+      "libero_spatial_swap_0": "j0b76af60",
+      "libero_goal_swap_1": "jd1695227",
+      "libero_object_swap_0": "jdc71c72d"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "j0b76af60",
+      "libero_goal_swap_1": "jd1695227",
+      "libero_object_swap_0": "jdc71c72d"
+    }
+  },
+  "a2": {
+    "agent": {
+      "libero_spatial_swap_0": "jfa0883c6",
+      "libero_goal_swap_1": "jbceb82cd",
+      "libero_object_swap_0": "jecfe7229"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "jfa0883c6",
+      "libero_goal_swap_1": "jbceb82cd",
+      "libero_object_swap_0": "jecfe7229"
+    }
+  },
+  "a3": {
+    "agent": {
+      "libero_spatial_swap_0": "je65841fc",
+      "libero_goal_swap_1": "jbceb82cd",
+      "libero_object_swap_0": "j258d371f"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "je65841fc",
+      "libero_goal_swap_1": "jbceb82cd",
+      "libero_object_swap_0": "j258d371f"
+    }
+  },
+  "r1": {
+    "agent": {
+      "libero_spatial_swap_0": "j30dabfcc",
+      "libero_goal_swap_1": "j95704a48",
+      "libero_object_swap_0": "j_retain"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "j30dabfcc",
+      "libero_goal_swap_1": "j95704a48",
+      "libero_object_swap_0": "j_retain"
+    }
+  },
+  "r2": {
+    "agent": {
+      "libero_spatial_swap_0": "j796dba3a",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "j7d4f66d3"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "j796dba3a",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "j7d4f66d3"
+    }
+  },
+  "r3": {
+    "agent": {
+      "libero_spatial_swap_0": "jcd889b66",
+      "libero_goal_swap_1": "je72dfece",
+      "libero_object_swap_0": "j5ad96771"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "jcd889b66",
+      "libero_goal_swap_1": "je72dfece",
+      "libero_object_swap_0": "j5ad96771"
+    }
+  },
+  "b1": {
+    "agent": {
+      "libero_spatial_swap_0": "j2d0e2c4f",
+      "libero_goal_swap_1": "jbceb82cd",
+      "libero_object_swap_0": "j83d0ae88"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "j2d0e2c4f",
+      "libero_goal_swap_1": "jbceb82cd",
+      "libero_object_swap_0": "j83d0ae88"
+    }
+  },
+  "b2": {
+    "agent": {
+      "libero_spatial_swap_0": "j116cfa5d",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "jcea74896"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "j116cfa5d",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "jcea74896"
+    }
+  },
+  "b3": {
+    "agent": {
+      "libero_spatial_swap_0": "j2d0e2c4f",
+      "libero_goal_swap_1": "jbceb82cd",
+      "libero_object_swap_0": "j8ad38d53"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "j2d0e2c4f",
+      "libero_goal_swap_1": "jbceb82cd",
+      "libero_object_swap_0": "j8ad38d53"
+    }
+  },
+  "q1": {
+    "agent": {
+      "libero_spatial_swap_0": "jb0b2f4ff",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "j_retain"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "jb0b2f4ff",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "j_retain"
+    }
+  },
+  "q2": {
+    "agent": {
+      "libero_spatial_swap_0": "j_data",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "j_retain"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "j_data",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "j_retain"
+    }
+  },
+  "q3": {
+    "agent": {
+      "libero_spatial_swap_0": "j254e31ac",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "jceb11232"
+    },
+    "rule": {
+      "libero_spatial_swap_0": "j254e31ac",
+      "libero_goal_swap_1": "j_retain",
+      "libero_object_swap_0": "jceb11232"
+    }
+  }
+}

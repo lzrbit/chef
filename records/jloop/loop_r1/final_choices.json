@@ -1,0 +1,113 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "data": "mixF",
+    "lam": 0.0,
+    "tau0": 0.61,
+    "alpha": 1.0,
+    "lr": 0.00032,
+    "steps_mult": 1.3
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "data": "mixF",
+    "lam": 0.16,
+    "tau0": 9.7,
+    "alpha": 0.73,
+    "lr": 8.6e-05,
+    "steps_mult": 1.9
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ]
+ },
+ "agent": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "mixF",
+    "lam": 0.0,
+    "tau0": 0.61,
+    "alpha": 1.0,
+    "lr": 0.00032,
+    "steps_mult": 1.3
+   },
+   "arm": "j30dabfcc",
+   "text": "mixF + consft 0.61 · lr 3e-04 × 1.3 steps",
+   "reason": "随机搜索：规则选择"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "mixF",
+    "lam": 0.16,
+    "tau0": 9.7,
+    "alpha": 0.73,
+    "lr": 8.6e-05,
+    "steps_mult": 1.9
+   },
+   "arm": "j95704a48",
+   "text": "mixF + kl 0.16 + consft 9.7 · lr 9e-05 × 1.9 steps · alpha 0.73",
+   "reason": "随机搜索：规则选择"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5",
+   "reason": "随机搜索：规则选择"
+  }
+ },
+ "rule": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "mixF",
+    "lam": 0.0,
+    "tau0": 0.61,
+    "alpha": 1.0,
+    "lr": 0.00032,
+    "steps_mult": 1.3
+   },
+   "arm": "j30dabfcc",
+   "text": "mixF + consft 0.61 · lr 3e-04 × 1.3 steps"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "mixF",
+    "lam": 0.16,
+    "tau0": 9.7,
+    "alpha": 0.73,
+    "lr": 8.6e-05,
+    "steps_mult": 1.9
+   },
+   "arm": "j95704a48",
+   "text": "mixF + kl 0.16 + consft 9.7 · lr 9e-05 × 1.9 steps · alpha 0.73"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+  }
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "round": 2,
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.85,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j0b76af60",
+    "why": "回放底座已达到 +75 且遗忘较低，温和缩放有望进一步降低 ΔL，同时保住学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "jce274c18",
+    "why": "rep20 · lr 3e-04 × 2 steps · alpha 0.85 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.7,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j2b45e506",
+    "why": "复用同一回放底座，测试更强缩放能否在当前约 +72 的学习门槛附近显著减少遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "jce274c18",
+    "why": "rep20 · lr 3e-04 × 2 steps · alpha 0.7 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 0.85,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j91638f6b",
+    "why": "弱 KL 底座已有 +80 的学习收益，温和缩放可检验其能否提供比回放缩放更稳妥的达标配置。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j900d43ef",
+    "why": "p + kl 0.1 · lr 3e-04 × 2 steps · alpha 0.85 的底座",
+    "by": "base"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.4,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j88103a87",
+    "why": "复用已有底座，检验适度缩小改动后能否保持达标的学习收益并降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.4 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.35,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j3d24a5be",
+    "why": "以低成本探查更保守的缩放，确认回放能否让这一强度仍满足学习约束。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.35 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 1.0,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jb5ac9a22",
+    "why": "在当前优势配置上叠加样本损失降权，检验能否保留学习收益并进一步压低遗忘代理。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 1.0,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "je89438e2",
+    "why": "rep20 + consft 1 · lr 1e-04 × 1 steps · alpha 0.5 的底座",
+    "by": "base"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j4c75c904",
+    "why": "复用已有强训练底座，检验中等缩放能否保留学习收益并显著降低其较高的 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "why": "p · lr 3e-04 × 2 steps · alpha 0.5 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.2,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jdc71c72d",
+    "why": "复用已有回放底座，检验回放与小幅缩放组合能否进一步降低遗忘，同时满足学习收益约束。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.2 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j382e8400",
+    "why": "与本轮相同强度和缩放的无 KL 配置对照，检验弱锚定能否在训练过程中改善学习与遗忘的折中。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j900d43ef",
+    "why": "p + kl 0.1 · lr 3e-04 × 2 steps · alpha 0.5 的底座",
+    "by": "base"
+   }
+  ]
+ }
+}

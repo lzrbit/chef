@@ -1,0 +1,26 @@
+{
+  "libero_spatial_swap_0": {
+    "full": "j2d0e2c4f",
+    "noaf": "j4a649298",
+    "nomask": "u_j2d0e2c4f",
+    "nolr": "j04eccf17",
+    "px": "px_j2d0e2c4f",
+    "j_rep": "j59b78b5d"
+  },
+  "libero_goal_swap_1": {
+    "full": "jbceb82cd",
+    "noaf": "j_none",
+    "nomask": "u_jbceb82cd",
+    "nolr": "jbceb82cd",
+    "px": "px_jbceb82cd",
+    "j_rep": "j59b78b5d"
+  },
+  "libero_object_swap_0": {
+    "full": "j83d0ae88",
+    "noaf": "j_none",
+    "nomask": "u_j83d0ae88",
+    "nolr": "j83d0ae88",
+    "px": "px_j83d0ae88",
+    "j_rep": "j59b78b5d"
+  }
+}

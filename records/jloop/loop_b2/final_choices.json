@@ -1,0 +1,113 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.5
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "data": "p",
+    "lam": 1.0,
+    "tau0": null,
+    "alpha": 0.25,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ]
+ },
+ "agent": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.5
+   },
+   "arm": "j116cfa5d",
+   "text": "rep20 · lr 3e-04 × 2.5 steps",
+   "reason": "配置6的学习代理为+80，达到不低于+77的要求。在所有达到该门槛的已测配置中，其遗忘代理ΔL最低（1.0147），因此选择它进行完整步数、两个新种子的正式训练。"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5",
+   "reason": "配置 2 的学习代理为 +40，是已完成探针中唯一达到学习门槛的配置，其遗忘代理 ΔL 为 0.1573。rep20 配置虽有更低的 ΔL，但学习代理最高为 +38，未达到门槛，因此选择配置 2 用两个新种子进行正式训练。"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 1.0,
+    "tau0": null,
+    "alpha": 0.25,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jcea74896",
+   "text": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.25",
+   "reason": "配置10的学习代理为+3，达到不低于固定方法+2的要求。在所有满足该要求且已有探针结果的配置中，它的遗忘代理ΔL最低（0.0019），因此选择它进行两个新种子的正式训练。"
+  }
+ },
+ "rule": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.5
+   },
+   "arm": "j116cfa5d",
+   "text": "rep20 · lr 3e-04 × 2.5 steps"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 1.0,
+    "tau0": null,
+    "alpha": 0.25,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jcea74896",
+   "text": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.25"
+  }
+ }
+}

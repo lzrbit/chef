@@ -1,0 +1,113 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.87,
+    "lr": 0.00036,
+    "steps_mult": 1.6
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "data": "rep20",
+    "lam": 2.4,
+    "tau0": 2.4,
+    "alpha": 1.0,
+    "lr": 0.00015,
+    "steps_mult": 1.5
+   }
+  ]
+ },
+ "agent": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.87,
+    "lr": 0.00036,
+    "steps_mult": 1.6
+   },
+   "arm": "j796dba3a",
+   "text": "p · lr 4e-04 × 1.6 steps · alpha 0.87",
+   "reason": "随机搜索：规则选择"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5",
+   "reason": "随机搜索：规则选择"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 2.4,
+    "tau0": 2.4,
+    "alpha": 1.0,
+    "lr": 0.00015,
+    "steps_mult": 1.5
+   },
+   "arm": "j7d4f66d3",
+   "text": "rep20 + kl 2.4 + consft 2.4 · lr 1e-04 × 1.5 steps",
+   "reason": "随机搜索：规则选择"
+  }
+ },
+ "rule": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.87,
+    "lr": 0.00036,
+    "steps_mult": 1.6
+   },
+   "arm": "j796dba3a",
+   "text": "p · lr 4e-04 × 1.6 steps · alpha 0.87"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 2.4,
+    "tau0": 2.4,
+    "alpha": 1.0,
+    "lr": 0.00015,
+    "steps_mult": 1.5
+   },
+   "arm": "j7d4f66d3",
+   "text": "rep20 + kl 2.4 + consft 2.4 · lr 1e-04 × 1.5 steps"
+  }
+ }
+}

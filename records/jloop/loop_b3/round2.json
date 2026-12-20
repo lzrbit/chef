@@ -1,0 +1,245 @@
+{
+ "round": 2,
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.9,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "je151c93d",
+    "why": "复用已有底座，检验轻度缩放能否保住学习门槛并降低 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j116cfa5d",
+    "why": "rep20 · lr 3e-04 × 2.5 steps · alpha 0.9 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.8,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j1a53cc36",
+    "why": "复用同一底座，以更强缩放探测学习仍达标时能否进一步降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j116cfa5d",
+    "why": "rep20 · lr 3e-04 × 2.5 steps · alpha 0.8 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 0.9,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j96aa5078",
+    "why": "组合回放、弱 KL 和轻度缩放，检验已有方法的收益能否叠加且保持学习达标。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j2d0e2c4f",
+    "why": "rep20 + kl 0.1 · lr 3e-04 × 2.5 steps · alpha 0.9 的底座",
+    "by": "base"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.55,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j6de1f99f",
+    "why": "复用已有底座，小幅提高 alpha，检验能否达到 +40 并保持较低 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.55 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.6,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jbceb82cd",
+    "why": "复用同一底座，进一步提高更新幅度，覆盖略强适应可能带来的学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.6 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.5
+    },
+    "arm": "je7b14eb8",
+    "why": "保持已有较好的缩放比例，检验增加训练步数能否让回放配置跨过学习门槛。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.5
+    },
+    "arm": "j546d6489",
+    "why": "rep20 · lr 1e-04 × 1.5 steps · alpha 0.5 的底座",
+    "by": "base"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.3,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j83d0ae88",
+    "why": "从 alpha=0.5 适度缩小改动，优先检验能否保留学习收益并改善当前最优 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "why": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.3 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.2,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j8ad38d53",
+    "why": "进一步缩放同一底座，探索达到 +2 学习门槛所需的改动量。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "why": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.2 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.1,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j766ba055",
+    "why": "测试允许的最小缩放；若学习仍达标，就可能获得本轮最低的 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "why": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.1 的底座",
+    "by": "base"
+   }
+  ]
+ }
+}

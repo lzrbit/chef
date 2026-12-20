@@ -1,0 +1,123 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.85,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "复用高学习底座，以低成本检验温和缩放能否在保持学习达标的同时降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "保持已达标的学习率和步数，检验比已有KL配置更弱的锚定能否兼顾学习与保留。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "why": "用旧任务成功回合缓解遗忘，并增加步数以大致补偿回放对修复数据训练量的稀释。",
+    "by": "agent"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.4,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用已有底座，低成本检验略微降低 alpha 能否保持 +40 的学习代理并进一步减少遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "保留当前最佳配置的更新幅度，检验旧任务成功回放能否在维持学习的同时降低 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "KL 1 已明显压制学习，改用十分之一强度并结合已有有效的 alpha，检验更温和的锚定能否改善权衡。",
+    "by": "agent"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.4,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用已有底座，检验比当前最优配置稍强的缩放能否保住 +2 学习代理并降低 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用已有 KL 底座，低成本检验 KL 与训练后缩放组合能否保住学习并使 ΔL 低于 0.0243。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "与当前最优配置只改变数据，检验旧任务成功回放能否在维持学习门槛的同时进一步减少遗忘。",
+    "by": "agent"
+   }
+  ]
+ },
+ "plans": {
+  "libero_spatial_swap_0": "围绕已达到 +77 的配方，分别测试温和缩放、轻量 KL 和旧任务回放，寻找学习代理≥+77且ΔL<1.4736的配置。第二轮根据学习门槛和遗忘结果细化最有希望的方向。",
+  "libero_goal_swap_1": "以学习代理不低于 +40、ΔL 低于 0.1573 为筛选标准，分别测试进一步缩小 alpha、加入旧任务回放和弱 KL 锚。第二轮根据结果细调最有希望的配置。",
+  "libero_object_swap_0": "优先用低成本的 alpha 缩放，检验能否在学习代理不低于 +2 时进一步降低 ΔL；同时测试旧任务回放与缩放的组合，为第二轮确定搜索方向。"
+ }
+}

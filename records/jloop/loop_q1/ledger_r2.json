@@ -1,0 +1,935 @@
+{
+ "libero_spatial_swap_0": {
+  "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "primary": "guided3",
+  "v044_rate": 0.13333333333333333,
+  "entries": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.5333333333333333,
+      "episodes": 60,
+      "dL": 0.7370064072795989
+     }
+    },
+    "learn": 0.5333333333333333,
+    "dL": 0.7370064072795989,
+    "text": "p · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_retain",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.31666666666666665,
+      "episodes": 60,
+      "dL": 0.2120250243659003
+     }
+    },
+    "learn": 0.31666666666666665,
+    "dL": 0.2120250243659003,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.19999999999999998,
+      "episodes": 60,
+      "dL": 0.1517734206462974
+     }
+    },
+    "learn": 0.19999999999999998,
+    "dL": 0.1517734206462974,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.7666666666666667,
+      "episodes": 60,
+      "dL": 1.4736328069470734
+     }
+    },
+    "learn": 0.7666666666666667,
+    "dL": 1.4736328069470734,
+    "text": "p · lr 3e-04 × 2 steps"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 1.9,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00019,
+     "steps_mult": 1.5
+    },
+    "arm": "j2eb97b97",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.35,
+      "episodes": 60,
+      "dL": 0.07159634182470904
+     }
+    },
+    "learn": 0.35,
+    "dL": 0.07159634182470904,
+    "text": "mixF + kl 1.9 · lr 2e-04 × 1.5 steps"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": 0.28,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 1.2
+    },
+    "arm": "jd03902f1",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.55,
+      "episodes": 60,
+      "dL": 0.57042453060917
+     }
+    },
+    "learn": 0.55,
+    "dL": 0.57042453060917,
+    "text": "mixF + consft 0.28 · lr 3e-04 × 1.2 steps"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 5.5e-05,
+     "steps_mult": 2.4
+    },
+    "arm": "j013e1f23",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.6666666666666667,
+      "episodes": 60,
+      "dL": 0.43391532811759703
+     }
+    },
+    "learn": 0.6666666666666667,
+    "dL": 0.43391532811759703,
+    "text": "rep20 · lr 6e-05 × 2.4 steps"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 4.2,
+     "tau0": null,
+     "alpha": 0.75,
+     "lr": 0.00013,
+     "steps_mult": 1.4
+    },
+    "arm": "j46f7a68d",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.13333333333333333,
+      "episodes": 60,
+      "dL": 0.012645346490055512
+     }
+    },
+    "learn": 0.13333333333333333,
+    "dL": 0.012645346490055512,
+    "text": "rep20 + kl 4.2 · lr 1e-04 × 1.4 steps · alpha 0.75"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 4.2,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00013,
+     "steps_mult": 1.4
+    },
+    "arm": "j5d8fce63",
+    "why": "rep20 + kl 4.2 · lr 1e-04 × 1.4 steps · alpha 0.75 的底座",
+    "by": "base",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.15,
+      "episodes": 60,
+      "dL": 0.020754091480436426
+     }
+    },
+    "learn": 0.15,
+    "dL": 0.020754091480436426,
+    "text": "rep20 + kl 4.2 · lr 1e-04 × 1.4 steps"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00024,
+     "steps_mult": 2.3
+    },
+    "arm": "jb0b2f4ff",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.7666666666666667,
+      "episodes": 60,
+      "dL": 0.8877208049934647
+     }
+    },
+    "learn": 0.7666666666666667,
+    "dL": 0.8877208049934647,
+    "text": "rep20 · lr 2e-04 × 2.3 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": 1.9,
+     "alpha": 1.0,
+     "lr": 0.00017,
+     "steps_mult": 1.0
+    },
+    "arm": "jf1e73cdd",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.5833333333333334,
+      "episodes": 60,
+      "dL": 1.0105845113837437
+     }
+    },
+    "learn": 0.5833333333333334,
+    "dL": 1.0105845113837437,
+    "text": "p + consft 1.9 · lr 2e-04 × 1 steps"
+   }
+  ]
+ },
+ "libero_goal_swap_1": {
+  "instruction": "put the bowl on the stove",
+  "primary": "guided3",
+  "v044_rate": 0.05,
+  "entries": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.23333333333333334,
+      "episodes": 60,
+      "dL": 0.46516845682885366
+     }
+    },
+    "learn": 0.23333333333333334,
+    "dL": 0.46516845682885366,
+    "text": "p · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_retain",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.4,
+      "episodes": 60,
+      "dL": 0.15729976223000058
+     }
+    },
+    "learn": 0.4,
+    "dL": 0.15729976223000058,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": -0.01666666666666667,
+      "episodes": 60,
+      "dL": 0.1298108424550654
+     }
+    },
+    "learn": -0.01666666666666667,
+    "dL": 0.1298108424550654,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.2,
+      "episodes": 60,
+      "dL": 1.013022331576628
+     }
+    },
+    "learn": 0.2,
+    "dL": 1.013022331576628,
+    "text": "p · lr 3e-04 × 2 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.8,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 9.4e-05,
+     "steps_mult": 2.7
+    },
+    "arm": "j9691cc09",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.0,
+      "episodes": 60,
+      "dL": 0.09819751812028699
+     }
+    },
+    "learn": 0.0,
+    "dL": 0.09819751812028699,
+    "text": "p + kl 1.8 · lr 9e-05 × 2.7 steps"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.22,
+     "lr": 6.4e-05,
+     "steps_mult": 1.4
+    },
+    "arm": "j01305672",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.05,
+      "episodes": 60,
+      "dL": 0.019228780025150626
+     }
+    },
+    "learn": 0.05,
+    "dL": 0.019228780025150626,
+    "text": "mixF · lr 6e-05 × 1.4 steps · alpha 0.22"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 6.4e-05,
+     "steps_mult": 1.4
+    },
+    "arm": "jc89f7a19",
+    "why": "mixF · lr 6e-05 × 1.4 steps · alpha 0.22 的底座",
+    "by": "base",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.11666666666666665,
+      "episodes": 60,
+      "dL": 0.23158799116749185
+     }
+    },
+    "learn": 0.11666666666666665,
+    "dL": 0.23158799116749185,
+    "text": "mixF · lr 6e-05 × 1.4 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.89,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00039,
+     "steps_mult": 1.8
+    },
+    "arm": "j515e3400",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": -0.01666666666666667,
+      "episodes": 60,
+      "dL": 0.2761770507245923
+     }
+    },
+    "learn": -0.01666666666666667,
+    "dL": 0.2761770507245923,
+    "text": "p + kl 0.89 · lr 4e-04 × 1.8 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.24,
+     "tau0": null,
+     "alpha": 0.83,
+     "lr": 0.00017,
+     "steps_mult": 0.91
+    },
+    "arm": "j76ef0f7f",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.3,
+      "episodes": 60,
+      "dL": 0.20155979567789473
+     }
+    },
+    "learn": 0.3,
+    "dL": 0.20155979567789473,
+    "text": "p + kl 0.24 · lr 2e-04 × 0.91 steps · alpha 0.83"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.24,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00017,
+     "steps_mult": 0.91
+    },
+    "arm": "jbae8594b",
+    "why": "p + kl 0.24 · lr 2e-04 × 0.91 steps · alpha 0.83 的底座",
+    "by": "base",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.38333333333333336,
+      "episodes": 60,
+      "dL": 0.2861338644679303
+     }
+    },
+    "learn": 0.38333333333333336,
+    "dL": 0.2861338644679303,
+    "text": "p + kl 0.24 · lr 2e-04 × 0.91 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": 0.37,
+     "alpha": 1.0,
+     "lr": 0.00019,
+     "steps_mult": 2.4
+    },
+    "arm": "j4d67dfad",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.18333333333333335,
+      "episodes": 60,
+      "dL": 1.096599325819573
+     }
+    },
+    "learn": 0.18333333333333335,
+    "dL": 1.096599325819573,
+    "text": "p + consft 0.37 · lr 2e-04 × 2.4 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.53,
+     "tau0": 2.4,
+     "alpha": 0.52,
+     "lr": 0.00024,
+     "steps_mult": 0.68
+    },
+    "arm": "jccc92145",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.0,
+      "episodes": 60,
+      "dL": 0.09250206163934697
+     }
+    },
+    "learn": 0.0,
+    "dL": 0.09250206163934697,
+    "text": "p + kl 0.53 + consft 2.4 · lr 2e-04 × 0.68 steps · alpha 0.52"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.53,
+     "tau0": 2.4,
+     "alpha": 1.0,
+     "lr": 0.00024,
+     "steps_mult": 0.68
+    },
+    "arm": "jfd6276f8",
+    "why": "p + kl 0.53 + consft 2.4 · lr 2e-04 × 0.68 steps · alpha 0.52 的底座",
+    "by": "base",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.016666666666666663,
+      "episodes": 60,
+      "dL": 0.28257601691792456
+     }
+    },
+    "learn": 0.016666666666666663,
+    "dL": 0.28257601691792456,
+    "text": "p + kl 0.53 + consft 2.4 · lr 2e-04 × 0.68 steps"
+   }
+  ]
+ },
+ "libero_object_swap_0": {
+  "instruction": "pick up the alphabet soup and place it in the basket",
+  "primary": "retarget3",
+  "v044_rate": 0.11666666666666667,
+  "entries": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": -0.03333333333333334,
+      "episodes": 60,
+      "dL": 0.13772280956036412
+     }
+    },
+    "learn": -0.03333333333333334,
+    "dL": 0.13772280956036412,
+    "text": "p · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_retain",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.016666666666666663,
+      "episodes": 60,
+      "dL": 0.02432894590019714
+     }
+    },
+    "learn": 0.016666666666666663,
+    "dL": 0.02432894590019714,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.016666666666666663,
+      "episodes": 60,
+      "dL": 0.041613071097526697
+     }
+    },
+    "learn": 0.016666666666666663,
+    "dL": 0.041613071097526697,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.04999999999999999,
+      "episodes": 60,
+      "dL": 0.41624088010368204
+     }
+    },
+    "learn": 0.04999999999999999,
+    "dL": 0.41624088010368204,
+    "text": "p · lr 3e-04 × 2 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.27,
+     "lr": 5.9e-05,
+     "steps_mult": 2.1
+    },
+    "arm": "j727eabef",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.0,
+      "episodes": 60,
+      "dL": 0.0048726625306049496
+     }
+    },
+    "learn": 0.0,
+    "dL": 0.0048726625306049496,
+    "text": "p · lr 6e-05 × 2.1 steps · alpha 0.27"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 5.9e-05,
+     "steps_mult": 2.1
+    },
+    "arm": "j2466a082",
+    "why": "p · lr 6e-05 × 2.1 steps · alpha 0.27 的底座",
+    "by": "base",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.1,
+      "episodes": 60,
+      "dL": 0.16025501068382125
+     }
+    },
+    "learn": 0.1,
+    "dL": 0.16025501068382125,
+    "text": "p · lr 6e-05 × 2.1 steps"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 1.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00012,
+     "steps_mult": 2.7
+    },
+    "arm": "j28dcedcf",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.11666666666666667,
+      "episodes": 60,
+      "dL": 0.06826104126396655
+     }
+    },
+    "learn": 0.11666666666666667,
+    "dL": 0.06826104126396655,
+    "text": "mixF + kl 1.1 · lr 1e-04 × 2.7 steps"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 1.8,
+     "alpha": 0.61,
+     "lr": 0.00038,
+     "steps_mult": 2.7
+    },
+    "arm": "jd43bfe7b",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.11666666666666667,
+      "episodes": 60,
+      "dL": 0.10621592695242725
+     }
+    },
+    "learn": 0.11666666666666667,
+    "dL": 0.10621592695242725,
+    "text": "rep20 + consft 1.8 · lr 4e-04 × 2.7 steps · alpha 0.61"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 1.8,
+     "alpha": 1.0,
+     "lr": 0.00038,
+     "steps_mult": 2.7
+    },
+    "arm": "j749aa5b1",
+    "why": "rep20 + consft 1.8 · lr 4e-04 × 2.7 steps · alpha 0.61 的底座",
+    "by": "base",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.04999999999999999,
+      "episodes": 60,
+      "dL": 0.3724051140306983
+     }
+    },
+    "learn": 0.04999999999999999,
+    "dL": 0.3724051140306983,
+    "text": "rep20 + consft 1.8 · lr 4e-04 × 2.7 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 2.0,
+     "tau0": 1.4,
+     "alpha": 1.0,
+     "lr": 0.00039,
+     "steps_mult": 2.5
+    },
+    "arm": "je002fa7e",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.04999999999999999,
+      "episodes": 60,
+      "dL": 0.048205934835797444
+     }
+    },
+    "learn": 0.04999999999999999,
+    "dL": 0.048205934835797444,
+    "text": "p + kl 2 + consft 1.4 · lr 4e-04 × 2.5 steps"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 0.63,
+     "alpha": 0.6,
+     "lr": 0.00024,
+     "steps_mult": 2.0
+    },
+    "arm": "j3f4eddc0",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.11666666666666667,
+      "episodes": 60,
+      "dL": 0.06709950526544292
+     }
+    },
+    "learn": 0.11666666666666667,
+    "dL": 0.06709950526544292,
+    "text": "rep20 + consft 0.63 · lr 2e-04 × 2 steps · alpha 0.6"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 0.63,
+     "alpha": 1.0,
+     "lr": 0.00024,
+     "steps_mult": 2.0
+    },
+    "arm": "j930e4b4c",
+    "why": "rep20 + consft 0.63 · lr 2e-04 × 2 steps · alpha 0.6 的底座",
+    "by": "base",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.15,
+      "episodes": 60,
+      "dL": 0.24444447044515982
+     }
+    },
+    "learn": 0.15,
+    "dL": 0.24444447044515982,
+    "text": "rep20 + consft 0.63 · lr 2e-04 × 2 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": 0.64,
+     "alpha": 0.44,
+     "lr": 5.2e-05,
+     "steps_mult": 1.0
+    },
+    "arm": "jb46a3ea5",
+    "why": "随机搜索",
+    "by": "random",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": -0.03333333333333334,
+      "episodes": 60,
+      "dL": 0.02948888886936142
+     }
+    },
+    "learn": -0.03333333333333334,
+    "dL": 0.02948888886936142,
+    "text": "p + consft 0.64 · lr 5e-05 × 1 steps · alpha 0.44"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": 0.64,
+     "alpha": 1.0,
+     "lr": 5.2e-05,
+     "steps_mult": 1.0
+    },
+    "arm": "j8070b3f2",
+    "why": "p + consft 0.64 · lr 5e-05 × 1 steps · alpha 0.44 的底座",
+    "by": "base",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": -0.016666666666666663,
+      "episodes": 60,
+      "dL": 0.1398521373838386
+     }
+    },
+    "learn": -0.016666666666666663,
+    "dL": 0.1398521373838386,
+    "text": "p + consft 0.64 · lr 5e-05 × 1 steps"
+   }
+  ]
+ }
+}

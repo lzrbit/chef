@@ -1,0 +1,167 @@
+{
+ "round": 1,
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.3,
+     "tau0": null,
+     "alpha": 0.44,
+     "lr": 0.00041,
+     "steps_mult": 0.51
+    },
+    "arm": "j4500b3a0",
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.3,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00041,
+     "steps_mult": 0.51
+    },
+    "arm": "j725c0e87",
+    "why": "p + kl 0.3 · lr 4e-04 × 0.51 steps · alpha 0.44 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 3.2,
+     "tau0": 1.5,
+     "alpha": 1.0,
+     "lr": 5.5e-05,
+     "steps_mult": 1.6
+    },
+    "arm": "j5cc6ece7",
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.47,
+     "lr": 0.00023,
+     "steps_mult": 1.1
+    },
+    "arm": "j78e52d4e",
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00023,
+     "steps_mult": 1.1
+    },
+    "arm": "je79ecd9b",
+    "why": "mixF · lr 2e-04 × 1.1 steps · alpha 0.47 的底座",
+    "by": "base"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 9.4,
+     "alpha": 1.0,
+     "lr": 5.1e-05,
+     "steps_mult": 0.98
+    },
+    "arm": "j0c39fe84",
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 2.4,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0002,
+     "steps_mult": 0.68
+    },
+    "arm": "j88c6d946",
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": 2.2,
+     "alpha": 1.0,
+     "lr": 9.6e-05,
+     "steps_mult": 1.7
+    },
+    "arm": "j5d2573b0",
+    "why": "随机搜索",
+    "by": "random"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.26,
+     "lr": 0.00023,
+     "steps_mult": 0.5
+    },
+    "arm": "jd112a7af",
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00023,
+     "steps_mult": 0.5
+    },
+    "arm": "j71f77266",
+    "why": "mixF · lr 2e-04 × 0.5 steps · alpha 0.26 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 2.4,
+     "tau0": 2.4,
+     "alpha": 1.0,
+     "lr": 0.00015,
+     "steps_mult": 1.5
+    },
+    "arm": "j7d4f66d3",
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 1.7,
+     "alpha": 1.0,
+     "lr": 0.00011,
+     "steps_mult": 0.82
+    },
+    "arm": "j1626373e",
+    "why": "随机搜索",
+    "by": "random"
+   }
+  ]
+ }
+}

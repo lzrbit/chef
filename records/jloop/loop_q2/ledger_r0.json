@@ -1,0 +1,311 @@
+{
+ "libero_spatial_swap_0": {
+  "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "primary": "guided3",
+  "v044_rate": 0.13333333333333333,
+  "entries": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.5333333333333333,
+      "episodes": 60,
+      "dL": 0.7370064072795989
+     }
+    },
+    "learn": 0.5333333333333333,
+    "dL": 0.7370064072795989,
+    "text": "p · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_retain",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.31666666666666665,
+      "episodes": 60,
+      "dL": 0.2120250243659003
+     }
+    },
+    "learn": 0.31666666666666665,
+    "dL": 0.2120250243659003,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.19999999999999998,
+      "episodes": 60,
+      "dL": 0.1517734206462974
+     }
+    },
+    "learn": 0.19999999999999998,
+    "dL": 0.1517734206462974,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.7666666666666667,
+      "episodes": 60,
+      "dL": 1.4736328069470734
+     }
+    },
+    "learn": 0.7666666666666667,
+    "dL": 1.4736328069470734,
+    "text": "p · lr 3e-04 × 2 steps"
+   }
+  ]
+ },
+ "libero_goal_swap_1": {
+  "instruction": "put the bowl on the stove",
+  "primary": "guided3",
+  "v044_rate": 0.05,
+  "entries": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.23333333333333334,
+      "episodes": 60,
+      "dL": 0.46516845682885366
+     }
+    },
+    "learn": 0.23333333333333334,
+    "dL": 0.46516845682885366,
+    "text": "p · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_retain",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.4,
+      "episodes": 60,
+      "dL": 0.15729976223000058
+     }
+    },
+    "learn": 0.4,
+    "dL": 0.15729976223000058,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": -0.01666666666666667,
+      "episodes": 60,
+      "dL": 0.1298108424550654
+     }
+    },
+    "learn": -0.01666666666666667,
+    "dL": 0.1298108424550654,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.2,
+      "episodes": 60,
+      "dL": 1.013022331576628
+     }
+    },
+    "learn": 0.2,
+    "dL": 1.013022331576628,
+    "text": "p · lr 3e-04 × 2 steps"
+   }
+  ]
+ },
+ "libero_object_swap_0": {
+  "instruction": "pick up the alphabet soup and place it in the basket",
+  "primary": "retarget3",
+  "v044_rate": 0.11666666666666667,
+  "entries": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": -0.03333333333333334,
+      "episodes": 60,
+      "dL": 0.13772280956036412
+     }
+    },
+    "learn": -0.03333333333333334,
+    "dL": 0.13772280956036412,
+    "text": "p · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_retain",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.016666666666666663,
+      "episodes": 60,
+      "dL": 0.02432894590019714
+     }
+    },
+    "learn": 0.016666666666666663,
+    "dL": 0.02432894590019714,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.016666666666666663,
+      "episodes": 60,
+      "dL": 0.041613071097526697
+     }
+    },
+    "learn": 0.016666666666666663,
+    "dL": 0.041613071097526697,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.04999999999999999,
+      "episodes": 60,
+      "dL": 0.41624088010368204
+     }
+    },
+    "learn": 0.04999999999999999,
+    "dL": 0.41624088010368204,
+    "text": "p · lr 3e-04 × 2 steps"
+   }
+  ]
+ }
+}

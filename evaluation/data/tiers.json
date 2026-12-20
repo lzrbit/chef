@@ -1,0 +1,182 @@
+{
+  "libero_spatial_swap_0": {
+    "a": [
+      [
+        "libero_spatial",
+        0
+      ]
+    ],
+    "b": [
+      [
+        "libero_spatial",
+        2
+      ],
+      [
+        "libero_spatial",
+        3
+      ]
+    ],
+    "c": [
+      [
+        "libero_goal",
+        8
+      ]
+    ],
+    "d": [
+      [
+        "libero_goal",
+        7
+      ]
+    ]
+  },
+  "libero_goal_swap_1": {
+    "a": [
+      [
+        "libero_goal",
+        1
+      ]
+    ],
+    "b": [
+      [
+        "libero_goal",
+        8
+      ],
+      [
+        "libero_goal",
+        4
+      ]
+    ],
+    "c": [
+      [
+        "libero_spatial",
+        0
+      ]
+    ],
+    "d": [
+      [
+        "libero_10",
+        5
+      ]
+    ]
+  },
+  "libero_object_swap_0": {
+    "a": [
+      [
+        "libero_object",
+        0
+      ]
+    ],
+    "b": [
+      [
+        "libero_object",
+        1
+      ],
+      [
+        "libero_object",
+        3
+      ]
+    ],
+    "c": [
+      [
+        "libero_goal",
+        8
+      ]
+    ],
+    "d": [
+      [
+        "libero_goal",
+        7
+      ]
+    ]
+  },
+  "libero_spatial_swap_7": {
+    "a": [
+      [
+        "libero_spatial",
+        7
+      ]
+    ],
+    "b": [
+      [
+        "libero_spatial",
+        2
+      ],
+      [
+        "libero_spatial",
+        3
+      ]
+    ],
+    "c": [
+      [
+        "libero_goal",
+        8
+      ]
+    ],
+    "d": [
+      [
+        "libero_goal",
+        7
+      ]
+    ]
+  },
+  "libero_goal_swap_4": {
+    "a": [
+      [
+        "libero_goal",
+        4
+      ]
+    ],
+    "b": [
+      [
+        "libero_goal",
+        8
+      ],
+      [
+        "libero_goal",
+        1
+      ]
+    ],
+    "c": [
+      [
+        "libero_spatial",
+        0
+      ]
+    ],
+    "d": [
+      [
+        "libero_10",
+        5
+      ]
+    ]
+  },
+  "libero_object_swap_2": {
+    "a": [
+      [
+        "libero_object",
+        2
+      ]
+    ],
+    "b": [
+      [
+        "libero_object",
+        1
+      ],
+      [
+        "libero_object",
+        3
+      ]
+    ],
+    "c": [
+      [
+        "libero_goal",
+        8
+      ]
+    ],
+    "d": [
+      [
+        "libero_goal",
+        7
+      ]
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+ "round": 2,
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.8,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j1a0d0d0b",
+    "why": "在当前达标配置中ΔL最低的回放底座上适度缩放，检验能否进一步减少遗忘并保持达标。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "jce274c18",
+    "why": "rep20 · lr 3e-04 × 2 steps · alpha 0.8 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.6,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "jc9d113ab",
+    "why": "已有alpha从1降至0.8同时改善学习和遗忘，继续降低以寻找更小ΔL的可行配置。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "why": "p · lr 3e-04 × 2 steps · alpha 0.6 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 0.8,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "jfa0883c6",
+    "why": "已有弱KL底座学习+80，利用其学习余量叠加缩放，争取兼顾达标和更低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j900d43ef",
+    "why": "p + kl 0.1 · lr 3e-04 × 2 steps · alpha 0.8 的底座",
+    "by": "base"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.4,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j88103a87",
+    "why": "复用已训底座，低成本检验进一步缩小改动能否降低 ΔL，同时保持当前至少+30的学习代理。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.4 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.6,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jbceb82cd",
+    "why": "复用同一底座，检验0.5附近是否存在学习收益更高且遗忘仍较小的缩放点。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.6 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 1.0,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jb5ac9a22",
+    "why": "保持已验证有效的回放与缩放，单独检验样本损失降权能否进一步降低遗忘并保住学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": 1.0,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "je89438e2",
+    "why": "rep20 + consft 1 · lr 1e-04 × 1 steps · alpha 0.5 的底座",
+    "by": "base"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.2,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "jbfc1ad2a",
+    "why": "复用已有底座，检验更充分训练配合强缩放能否在低遗忘下提高学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "why": "p · lr 3e-04 × 2 steps · alpha 0.2 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j4c75c904",
+    "why": "同底座低成本比较中等缩放，寻找比 alpha 0.2 学得更多且遗忘仍较小的配置。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "why": "p · lr 3e-04 × 2 steps · alpha 0.5 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j382e8400",
+    "why": "与上一配置直接比较，检验弱 KL 能否进一步降低遗忘并保留高强度训练的学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j900d43ef",
+    "why": "p + kl 0.1 · lr 3e-04 × 2 steps · alpha 0.5 的底座",
+    "by": "base"
+   }
+  ]
+ }
+}

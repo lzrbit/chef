@@ -1,0 +1,123 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.9,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "why": "复用已有底座，检验轻度缩放能否保住学习门槛并降低 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.8,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "why": "复用同一底座，以更强缩放探测学习仍达标时能否进一步降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 0.9,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "why": "组合回放、弱 KL 和轻度缩放，检验已有方法的收益能否叠加且保持学习达标。",
+    "by": "agent"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.55,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用已有底座，小幅提高 alpha，检验能否达到 +40 并保持较低 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.6,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用同一底座，进一步提高更新幅度，覆盖略强适应可能带来的学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.5
+    },
+    "why": "保持已有较好的缩放比例，检验增加训练步数能否让回放配置跨过学习门槛。",
+    "by": "agent"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.3,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "从 alpha=0.5 适度缩小改动，优先检验能否保留学习收益并改善当前最优 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.2,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "进一步缩放同一底座，探索达到 +2 学习门槛所需的改动量。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.1,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "测试允许的最小缩放；若学习仍达标，就可能获得本轮最低的 ΔL。",
+    "by": "agent"
+   }
+  ]
+ },
+ "plans": {
+  "libero_spatial_swap_0": "以学习代理不低于 +77 为硬门槛，围绕当前合格配置中 ΔL 最小的 rep20 底座，用低成本缩放探测更低遗忘的配置，并检验弱 KL 的叠加收益。",
+  "libero_goal_swap_1": "rep20 的学习代理 +38 已接近 +40 门槛，且 ΔL 明显更低；本轮优先用低成本的 alpha 微调寻找达标点，并测试适度增加训练步数能否补足学习。",
+  "libero_object_swap_0": "最后一轮复用学习代理为 +13 的 KL=1 底座，低成本测试更小的 alpha。寻找学习代理仍不低于 +2、且 ΔL 低于当前最优 0.0074 的配置。"
+ }
+}

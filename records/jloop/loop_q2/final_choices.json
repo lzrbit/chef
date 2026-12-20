@@ -1,0 +1,113 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ]
+ },
+ "agent": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   },
+   "arm": "j_data",
+   "text": "p · lr 3e-04 × 2 steps",
+   "reason": "随机搜索：规则选择"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5",
+   "reason": "随机搜索：规则选择"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5",
+   "reason": "随机搜索：规则选择"
+  }
+ },
+ "rule": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   },
+   "arm": "j_data",
+   "text": "p · lr 3e-04 × 2 steps"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+  }
+ }
+}

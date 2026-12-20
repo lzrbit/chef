@@ -1,0 +1,123 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.85,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "保留高学习率和完整训练步数，检验成功回放配合温和缩放能否保住学习收益并降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 0.7,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "复用已有弱 KL 底座，低成本检验 KL 与缩放组合能否在满足学习门槛时进一步降低 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.65,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "复用已有底座，在 alpha 0.7 已达到 +75 的基础上小幅加强缩放，探测学习门槛附近更低的遗忘。",
+    "by": "agent"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.4,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "低成本检验进一步缩放能否降低遗忘，同时保持学习收益达到当前 +30 的门槛。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.6,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用同一底座，检验略增更新幅度能否提高学习收益，并测量对应的遗忘代价。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.05,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "检验弱 KL 与回放、缩放组合能否进一步降低 ΔL，并保留当前配置的学习收益。",
+    "by": "agent"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "复用已有底座，低成本检验较强缩放能否大幅降低 ΔL，同时保住所需学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.75,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "提供更有希望保住学习收益的中间缩放档，与 alpha 0.5 比较学习和遗忘的取舍。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.3,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "检验温和 KL 能否在训练过程中限制漂移，同时保留 mixF 的学习优势。",
+    "by": "agent"
+   }
+  ]
+ },
+ "plans": {
+  "libero_spatial_swap_0": "以当前最佳学习代理 +82 为参照，寻找学习收益不低于 +72、同时 ΔL 更小的配置。本轮比较成功回放与两种可复用已有底座的缩放方案，最终按所有结果重新确定学习门槛。",
+  "libero_goal_swap_1": "围绕当前表现最好的 rep20＋alpha 0.5，优先复用底座探索缩放幅度，并检验弱 KL 的叠加效果。最终以全部已有结果中的最高学习收益减 10 个百分点为门槛，在达标配置中选择 ΔL 最小者。",
+  "libero_object_swap_0": "围绕学习最好的 mixF 底座，用两档 alpha 寻找保留学习收益的低遗忘配置，并测试温和 KL。当前学习门槛为 +13 点，最终按所有已测配置的最佳学习结果更新。"
+ }
+}

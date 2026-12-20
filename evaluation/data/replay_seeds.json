@@ -1,0 +1,20 @@
+{
+  "jl:libero_spatial_swap_0:jrep:full-replay:test": 136748948228964,
+  "jl:libero_spatial_swap_0:jrep:full-replay:bc": 110611933298062,
+  "jl:libero_spatial_swap_0:jrep:full-replay:a": 26626098194936,
+  "jl:libero_goal_swap_1:jrep:full-replay:test": 65392537066304,
+  "jl:libero_goal_swap_1:jrep:full-replay:bc": 100892716833041,
+  "jl:libero_goal_swap_1:jrep:full-replay:a": 264670851749927,
+  "jl:libero_object_swap_0:jrep:full-replay:test": 42092934327691,
+  "jl:libero_object_swap_0:jrep:full-replay:bc": 14844604241865,
+  "jl:libero_object_swap_0:jrep:full-replay:a": 267150064307971,
+  "jl:libero_spatial_swap_0:jrep:replay-naive:test": 189835407166282,
+  "jl:libero_spatial_swap_0:jrep:replay-naive:bc": 231739919567293,
+  "jl:libero_spatial_swap_0:jrep:replay-naive:a": 220961950045689,
+  "jl:libero_goal_swap_1:jrep:replay-naive:test": 190105961366924,
+  "jl:libero_goal_swap_1:jrep:replay-naive:bc": 165497822211104,
+  "jl:libero_goal_swap_1:jrep:replay-naive:a": 181170554125988,
+  "jl:libero_object_swap_0:jrep:replay-naive:test": 35574922426412,
+  "jl:libero_object_swap_0:jrep:replay-naive:bc": 63802921059591,
+  "jl:libero_object_swap_0:jrep:replay-naive:a": 136786281050315
+}

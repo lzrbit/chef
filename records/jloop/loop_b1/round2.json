@@ -1,0 +1,232 @@
+{
+ "round": 2,
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.9,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "je151c93d",
+    "why": "复用已有底座，检验温和缩放能否保住 +77 的学习门槛并降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j116cfa5d",
+    "why": "rep20 · lr 3e-04 × 2.5 steps · alpha 0.9 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.8,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j1a53cc36",
+    "why": "复用同一底座，以更强缩放探索进一步降低 ΔL 的空间，同时检查学习是否仍达标。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j116cfa5d",
+    "why": "rep20 · lr 3e-04 × 2.5 steps · alpha 0.8 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j2d0e2c4f",
+    "why": "弱 KL 在 p 数据上已得到学习达标且遗忘较低的结果，检验它与回放组合后能否进一步改善。",
+    "by": "agent"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.45,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j2660e31a",
+    "why": "检查略减更新能否改善学习表现，同时进一步降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.45 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.55,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j6de1f99f",
+    "why": "在学习 +38、ΔL 0.0285 的配置附近略增更新，争取跨过 +40 门槛。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.55 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.6,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jbceb82cd",
+    "why": "进一步增加更新幅度，检验能否补足学习收益，同时保持低于现有达标配置的遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.6 的底座",
+    "by": "base"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.4,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jcaa9257f",
+    "why": "复用已有底座，检验适度缩放能否保住学习收益并进一步降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "why": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.4 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.3,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j83d0ae88",
+    "why": "利用当前学习代理的余量，低成本探索更小改动是否仍满足学习门槛。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "why": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.3 的底座",
+    "by": "base"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j31c30248",
+    "why": "检验 KL 与回放组合能否使学习代理达到门槛，同时延续回放配置较低的遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jddf55919",
+    "why": "rep20 + kl 1 · lr 1e-04 × 1 steps · alpha 0.5 的底座",
+    "by": "base"
+   }
+  ]
+ }
+}

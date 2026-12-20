@@ -1,0 +1,113 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "data": "rep20",
+    "lam": 0.1,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.5
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.6,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "data": "p",
+    "lam": 1.0,
+    "tau0": null,
+    "alpha": 0.2,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ]
+ },
+ "agent": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.1,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.5
+   },
+   "arm": "j2d0e2c4f",
+   "text": "rep20 + kl 0.1 · lr 3e-04 × 2.5 steps",
+   "reason": "配置11的学习代理为+80，达到不低于+77的要求，且ΔL为0.7788，是所有满足学习门槛的配置中最低的。选择该配置按完整步数、两个新种子进行正式训练。"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.6,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jbceb82cd",
+   "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.6",
+   "reason": "配置11的学习代理为+52，满足不低于+40的要求。在满足门槛的已测配置中，其ΔL最低（0.0445，配置2为0.1573），因此选择它进行正式训练。"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 1.0,
+    "tau0": null,
+    "alpha": 0.2,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j8ad38d53",
+   "text": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.2",
+   "reason": "配置10的学习代理为+5，达到不低于+2的要求，且ΔL为0.0011，是所有满足学习门槛的已测配置中最低的。配置11虽然ΔL更低，但学习代理为0，未达到门槛，因此选择配置10进行两个新种子的正式训练。"
+  }
+ },
+ "rule": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.1,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.5
+   },
+   "arm": "j2d0e2c4f",
+   "text": "rep20 + kl 0.1 · lr 3e-04 × 2.5 steps"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.6,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jbceb82cd",
+   "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.6"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 1.0,
+    "tau0": null,
+    "alpha": 0.2,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j8ad38d53",
+   "text": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.2"
+  }
+ }
+}

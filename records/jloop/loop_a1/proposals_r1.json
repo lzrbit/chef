@@ -1,0 +1,123 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.85,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "复用学习 +77 的底座，低成本检验温和缩放能否保住学习门槛并降低 ΔL。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "保留强学习配方并加入旧任务成功回合，检验回放能否在维持高学习收益时减少遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "why": "在强学习配方上使用比已试 KL 1 更弱的锚，寻找学习收益达到门槛且 ΔL 更低的折中。",
+    "by": "agent"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.35,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用已有底座，低成本检验进一步缩放能否在保住学习收益的同时降低遗忘。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "在当前最佳缩放比例下加入旧任务成功回放，检验能否改善学习与遗忘的权衡。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "KL=1 已明显抑制学习，改用弱 KL 配合当前最佳缩放比例，检验较温和的锚定是否有效。",
+    "by": "agent"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "与已有 p 默认配置直接对照，检验引入另一修复程序的成功数据能否提高学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "检验旧任务成功回放能否降低 ΔL，同时保留修复任务的学习收益。",
+    "by": "agent"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.2,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "why": "复用已有底座，低成本检验进一步缩放能否降低遗忘且保持在最佳学习收益的 10 点以内。",
+    "by": "agent"
+   }
+  ]
+ },
+ "plans": {
+  "libero_spatial_swap_0": "以当前最佳学习代理 +77 对应的 +67 门槛为目标，比较强学习底座上的 LoRA 缩放、旧任务回放和弱 KL 锚能降低多少遗忘。下一轮根据结果细调最有希望的配置。",
+  "libero_goal_swap_1": "围绕当前学习收益最高的 alpha=0.5 配置，比较进一步缩放、成功回放和弱 KL 能否降低遗忘。以当前学习收益至少 +30 点为参考，后续按所有已测配置的最佳收益更新门槛。",
+  "libero_object_swap_0": "现有学习代理的差异处于噪声量级，本轮固定默认学习率和步数，比较两种新数据配方的学习与遗忘表现。同时用更小的 alpha 低成本探索低遗忘候选，下一轮根据结果调整。"
+ }
+}

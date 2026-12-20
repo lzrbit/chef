@@ -1,0 +1,863 @@
+{
+ "libero_spatial_swap_0": {
+  "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "primary": "guided3",
+  "v044_rate": 0.13333333333333333,
+  "entries": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.5333333333333333,
+      "episodes": 60,
+      "dL": 0.7370064072795989
+     }
+    },
+    "learn": 0.5333333333333333,
+    "dL": 0.7370064072795989,
+    "text": "p · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_retain",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.31666666666666665,
+      "episodes": 60,
+      "dL": 0.2120250243659003
+     }
+    },
+    "learn": 0.31666666666666665,
+    "dL": 0.2120250243659003,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.19999999999999998,
+      "episodes": 60,
+      "dL": 0.1517734206462974
+     }
+    },
+    "learn": 0.19999999999999998,
+    "dL": 0.1517734206462974,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.7666666666666667,
+      "episodes": 60,
+      "dL": 1.4736328069470734
+     }
+    },
+    "learn": 0.7666666666666667,
+    "dL": 1.4736328069470734,
+    "text": "p · lr 3e-04 × 2 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.8,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j37565e42",
+    "why": "复用已有底座，低成本检验适度缩放能否保住 +77 并降低遗忘。",
+    "by": "agent",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.8333333333333334,
+      "episodes": 60,
+      "dL": 1.0490836131439605
+     }
+    },
+    "learn": 0.8333333333333334,
+    "dL": 1.0490836131439605,
+    "text": "p · lr 3e-04 × 2 steps · alpha 0.8"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j116cfa5d",
+    "why": "用旧任务成功回合抑制遗忘，增加步数以补偿修复数据占比下降。",
+    "by": "agent",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.8,
+      "episodes": 60,
+      "dL": 1.0146874328446742
+     }
+    },
+    "learn": 0.8,
+    "dL": 1.0146874328446742,
+    "text": "rep20 · lr 3e-04 × 2.5 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.1,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j22348b96",
+    "why": "测试弱 KL 能否降低参数更新造成的漂移，并用额外步数争取维持 +77 的学习水平。",
+    "by": "agent",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.8,
+      "episodes": 60,
+      "dL": 1.210170144041025
+     }
+    },
+    "learn": 0.8,
+    "dL": 1.210170144041025,
+    "text": "p + kl 0.1 · lr 3e-04 × 2.5 steps"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.8,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "j1a53cc36",
+    "why": "对当前最优达标底座做温和缩放，以较低成本寻找保住学习门槛且遗忘更少的配置。",
+    "by": "agent",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.7166666666666667,
+      "episodes": 60,
+      "dL": 0.662678576689939
+     }
+    },
+    "learn": 0.7166666666666667,
+    "dL": 0.662678576689939,
+    "text": "rep20 · lr 3e-04 × 2.5 steps · alpha 0.8"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.65,
+     "lr": 0.0003,
+     "steps_mult": 2.5
+    },
+    "arm": "jcfc88ee7",
+    "why": "进一步缩小同一底座的更新，探索学习仍达 +77 时能够实现的更低 ΔL。",
+    "by": "agent",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.5333333333333333,
+      "episodes": 60,
+      "dL": 0.43649133272676566
+     }
+    },
+    "learn": 0.5333333333333333,
+    "dL": 0.43649133272676566,
+    "text": "rep20 · lr 3e-04 × 2.5 steps · alpha 0.65"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.7,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "jeba59f1e",
+    "why": "该底座在 alpha 0.8 时测得学习 +83，继续降低 alpha，检验能否保住门槛并改善 ΔL。",
+    "by": "agent",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.75,
+      "episodes": 60,
+      "dL": 0.8448449048914684
+     }
+    },
+    "learn": 0.75,
+    "dL": 0.8448449048914684,
+    "text": "p · lr 3e-04 × 2 steps · alpha 0.7"
+   }
+  ]
+ },
+ "libero_goal_swap_1": {
+  "instruction": "put the bowl on the stove",
+  "primary": "guided3",
+  "v044_rate": 0.05,
+  "entries": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.23333333333333334,
+      "episodes": 60,
+      "dL": 0.46516845682885366
+     }
+    },
+    "learn": 0.23333333333333334,
+    "dL": 0.46516845682885366,
+    "text": "p · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_retain",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.4,
+      "episodes": 60,
+      "dL": 0.15729976223000058
+     }
+    },
+    "learn": 0.4,
+    "dL": 0.15729976223000058,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": -0.01666666666666667,
+      "episodes": 60,
+      "dL": 0.1298108424550654
+     }
+    },
+    "learn": -0.01666666666666667,
+    "dL": 0.1298108424550654,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.2,
+      "episodes": 60,
+      "dL": 1.013022331576628
+     }
+    },
+    "learn": 0.2,
+    "dL": 1.013022331576628,
+    "text": "p · lr 3e-04 × 2 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.4,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j8a2767a8",
+    "why": "复用已有底座，以低成本检验进一步缩小 LoRA 改动能否保持 +40 学习并降低遗忘。",
+    "by": "agent",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.18333333333333335,
+      "episodes": 60,
+      "dL": 0.10966113825977247
+     }
+    },
+    "learn": 0.18333333333333335,
+    "dL": 0.10966113825977247,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.4"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jd1695227",
+    "why": "在当前最佳缩放比例下加入旧任务成功回合，检验回放能否降低 ΔL 并保持学习门槛。",
+    "by": "agent",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.38333333333333336,
+      "episodes": 60,
+      "dL": 0.02847794641191805
+     }
+    },
+    "learn": 0.38333333333333336,
+    "dL": 0.02847794641191805,
+    "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.5 的底座",
+    "by": "base",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.18333333333333335,
+      "episodes": 60,
+      "dL": 0.16522533483886426
+     }
+    },
+    "learn": 0.18333333333333335,
+    "dL": 0.16522533483886426,
+    "text": "rep20 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.05,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j4f5e16aa",
+    "why": "KL=1 已明显压制学习，因此测试最弱 KL 与现有有效缩放的组合，寻找更温和的保留约束。",
+    "by": "agent",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.23333333333333334,
+      "episodes": 60,
+      "dL": 0.14002289572381416
+     }
+    },
+    "learn": 0.23333333333333334,
+    "dL": 0.14002289572381416,
+    "text": "p + kl 0.05 · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.05,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "je7c48b4a",
+    "why": "p + kl 0.05 · lr 1e-04 × 1 steps · alpha 0.5 的底座",
+    "by": "base",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.33333333333333337,
+      "episodes": 60,
+      "dL": 0.4219592170415646
+     }
+    },
+    "learn": 0.33333333333333337,
+    "dL": 0.4219592170415646,
+    "text": "p + kl 0.05 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.55,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j6de1f99f",
+    "why": "复用已有底座，小幅增强 LoRA 改动，测试能否补足学习门槛且维持低 ΔL。",
+    "by": "agent",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.38333333333333336,
+      "episodes": 60,
+      "dL": 0.03599167278402352
+     }
+    },
+    "learn": 0.38333333333333336,
+    "dL": 0.03599167278402352,
+    "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.55"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.45,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j2660e31a",
+    "why": "低成本检查更小缩放是否仍能达标；若达标，可能进一步降低遗忘。",
+    "by": "agent",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.21666666666666667,
+      "episodes": 60,
+      "dL": 0.02183207432307037
+     }
+    },
+    "learn": 0.21666666666666667,
+    "dL": 0.02183207432307037,
+    "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.45"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.2
+    },
+    "arm": "j723ad16b",
+    "why": "保留回放和已有最佳缩放，小幅延长训练，测试能否提高学习代理而不过多增加 ΔL。",
+    "by": "agent",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.3,
+      "episodes": 60,
+      "dL": 0.0319789605065515
+     }
+    },
+    "learn": 0.3,
+    "dL": 0.0319789605065515,
+    "text": "rep20 · lr 1e-04 × 1.2 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.2
+    },
+    "arm": "j2c63c065",
+    "why": "rep20 · lr 1e-04 × 1.2 steps · alpha 0.5 的底座",
+    "by": "base",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.21666666666666667,
+      "episodes": 60,
+      "dL": 0.18630234413431027
+     }
+    },
+    "learn": 0.21666666666666667,
+    "dL": 0.18630234413431027,
+    "text": "rep20 · lr 1e-04 × 1.2 steps"
+   }
+  ]
+ },
+ "libero_object_swap_0": {
+  "instruction": "pick up the alphabet soup and place it in the basket",
+  "primary": "retarget3",
+  "v044_rate": 0.11666666666666667,
+  "entries": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_none",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": -0.03333333333333334,
+      "episodes": 60,
+      "dL": 0.13772280956036412
+     }
+    },
+    "learn": -0.03333333333333334,
+    "dL": 0.13772280956036412,
+    "text": "p · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_retain",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.016666666666666663,
+      "episodes": 60,
+      "dL": 0.02432894590019714
+     }
+    },
+    "learn": 0.016666666666666663,
+    "dL": 0.02432894590019714,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j_kl",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.016666666666666663,
+      "episodes": 60,
+      "dL": 0.041613071097526697
+     }
+    },
+    "learn": 0.016666666666666663,
+    "dL": 0.041613071097526697,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0003,
+     "steps_mult": 2.0
+    },
+    "arm": "j_data",
+    "round": 0,
+    "by": "seed",
+    "why": "固定方法，所有运行共用",
+    "seeds": {
+     "1000": {
+      "learn": 0.04999999999999999,
+      "episodes": 60,
+      "dL": 0.41624088010368204
+     }
+    },
+    "learn": 0.04999999999999999,
+    "dL": 0.41624088010368204,
+    "text": "p · lr 3e-04 × 2 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.35,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j2eb2f0c7",
+    "why": "复用已有底座，检验比 alpha 0.5 更强的缩放能否保住学习门槛并进一步降低遗忘。",
+    "by": "agent",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.0,
+      "episodes": 60,
+      "dL": 0.01067660054270943
+     }
+    },
+    "learn": 0.0,
+    "dL": 0.01067660054270943,
+    "text": "p · lr 1e-04 × 1 steps · alpha 0.35"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jb626d954",
+    "why": "复用已有 KL 底座，检验 KL 与缩放叠加后能否保住学习门槛并超过当前最优的遗忘表现。",
+    "by": "agent",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.13333333333333333,
+      "episodes": 60,
+      "dL": 0.0093446498738818
+     }
+    },
+    "learn": 0.13333333333333333,
+    "dL": 0.0093446498738818,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jd1695227",
+    "why": "在当前最佳配置上加入旧任务成功回放，直接检验回放能否进一步降低遗忘且保持学习收益。",
+    "by": "agent",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": 0.0,
+      "episodes": 60,
+      "dL": 0.006922296461457985
+     }
+    },
+    "learn": 0.0,
+    "dL": 0.006922296461457985,
+    "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j59b78b5d",
+    "why": "rep20 · lr 1e-04 × 1 steps · alpha 0.5 的底座",
+    "by": "base",
+    "round": 1,
+    "seeds": {
+     "1000": {
+      "learn": -0.06666666666666667,
+      "episodes": 60,
+      "dL": 0.07571179659904113
+     }
+    },
+    "learn": -0.06666666666666667,
+    "dL": 0.07571179659904113,
+    "text": "rep20 · lr 1e-04 × 1 steps"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.35,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j453f7bf2",
+    "why": "复用最佳底座，适度缩小更新，检验能否保留学习收益并降低 ΔL。",
+    "by": "agent",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.08333333333333334,
+      "episodes": 60,
+      "dL": 0.004225783026985092
+     }
+    },
+    "learn": 0.08333333333333334,
+    "dL": 0.004225783026985092,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.35"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.25,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jcea74896",
+    "why": "复用同一底座进一步缩放，探测学习达到 +2 时可获得的更低 ΔL。",
+    "by": "agent",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.033333333333333326,
+      "episodes": 60,
+      "dL": 0.0019247422971862501
+     }
+    },
+    "learn": 0.033333333333333326,
+    "dL": 0.0019247422971862501,
+    "text": "p + kl 1 · lr 1e-04 × 1 steps · alpha 0.25"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 0.5,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "j31c30248",
+    "why": "回放已表现出较低遗忘，加入当前有效的 KL 锚，检验组合后能否同时满足学习门槛与更低 ΔL。",
+    "by": "agent",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": 0.06666666666666665,
+      "episodes": 60,
+      "dL": 0.0036064523417735474
+     }
+    },
+    "learn": 0.06666666666666665,
+    "dL": 0.0036064523417735474,
+    "text": "rep20 + kl 1 · lr 1e-04 × 1 steps · alpha 0.5"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 1.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0001,
+     "steps_mult": 1.0
+    },
+    "arm": "jddf55919",
+    "why": "rep20 + kl 1 · lr 1e-04 × 1 steps · alpha 0.5 的底座",
+    "by": "base",
+    "round": 2,
+    "seeds": {
+     "1000": {
+      "learn": -0.016666666666666663,
+      "episodes": 60,
+      "dL": 0.02216668552552749
+     }
+    },
+    "learn": -0.016666666666666663,
+    "dL": 0.02216668552552749,
+    "text": "rep20 + kl 1 · lr 1e-04 × 1 steps"
+   }
+  ]
+ }
+}

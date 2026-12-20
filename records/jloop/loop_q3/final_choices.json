@@ -1,0 +1,113 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.81,
+    "lr": 0.00013,
+    "steps_mult": 2.9
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "data": "mixF",
+    "lam": 1.6,
+    "tau0": 0.85,
+    "alpha": 0.25,
+    "lr": 0.00011,
+    "steps_mult": 1.8
+   }
+  ]
+ },
+ "agent": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.81,
+    "lr": 0.00013,
+    "steps_mult": 2.9
+   },
+   "arm": "j254e31ac",
+   "text": "p · lr 1e-04 × 2.9 steps · alpha 0.81",
+   "reason": "随机搜索：规则选择"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5",
+   "reason": "随机搜索：规则选择"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "mixF",
+    "lam": 1.6,
+    "tau0": 0.85,
+    "alpha": 0.25,
+    "lr": 0.00011,
+    "steps_mult": 1.8
+   },
+   "arm": "jceb11232",
+   "text": "mixF + kl 1.6 + consft 0.85 · lr 1e-04 × 1.8 steps · alpha 0.25",
+   "reason": "随机搜索：规则选择"
+  }
+ },
+ "rule": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.81,
+    "lr": 0.00013,
+    "steps_mult": 2.9
+   },
+   "arm": "j254e31ac",
+   "text": "p · lr 1e-04 × 2.9 steps · alpha 0.81"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "p",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "j_retain",
+   "text": "p · lr 1e-04 × 1 steps · alpha 0.5"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "mixF",
+    "lam": 1.6,
+    "tau0": 0.85,
+    "alpha": 0.25,
+    "lr": 0.00011,
+    "steps_mult": 1.8
+   },
+   "arm": "jceb11232",
+   "text": "mixF + kl 1.6 + consft 0.85 · lr 1e-04 × 1.8 steps · alpha 0.25"
+  }
+ }
+}

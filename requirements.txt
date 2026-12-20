@@ -1,0 +1,3 @@
+# Reproduce the archived results on Python 3.12, without the training environment.
+numpy==2.4.1
+scipy==1.17.1

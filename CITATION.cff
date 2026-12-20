@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using the CHEF research code."
+type: software
+title: "CHEF research code for No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies"
+license: MIT
+authors:
+  - family-names: "Li"
+    given-names: "Zirui"
+  - family-names: "Yan"
+    given-names: "Yujie"
+  - family-names: "Xu"
+    given-names: "Haoran"
+  - family-names: "Ren"
+    given-names: "Yangang"
+  - family-names: "Liu"
+    given-names: "Ziwei"
+  - family-names: "Lv"
+    given-names: "Chen"

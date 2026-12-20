@@ -1,0 +1,113 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.85,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.2,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ]
+ },
+ "agent": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.85,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   },
+   "arm": "j0b76af60",
+   "text": "rep20 · lr 3e-04 × 2 steps · alpha 0.85",
+   "reason": "配置 8 的学习代理为 +73，比已试配置的最高值 +83 低 10 个百分点，满足按探针筛选的收益门槛。在所有达到该门槛的配置中，它的遗忘代理 ΔL 最低（0.6577），因此选择它进行两个新种子的正式训练。"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jd1695227",
+   "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.5",
+   "reason": "按现有探针，配置6的学习收益为+38，仅比最佳的+40低2个百分点，满足10个百分点以内的门槛。在满足该门槛的配置中，它的遗忘代理ΔL最低（0.0285），因此最符合兼顾学习与保留旧能力的目标；正式训练表现仍需两个新种子验证。"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.2,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jdc71c72d",
+   "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.2",
+   "reason": "9号的学习代理为+10点，是已测配置中最高的，满足距最佳不超过10点的筛选要求。其遗忘代理ΔL为-0.0014，也是所有配置中最低的，因此现有探针证据最支持选择它进行两个新种子的完整正式训练。"
+  }
+ },
+ "rule": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.85,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   },
+   "arm": "j0b76af60",
+   "text": "rep20 · lr 3e-04 × 2 steps · alpha 0.85"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.5,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jd1695227",
+   "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.5"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.2,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jdc71c72d",
+   "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.2"
+  }
+ }
+}

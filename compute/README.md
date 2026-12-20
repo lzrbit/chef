@@ -1,0 +1,7 @@
+# GPU accounting
+
+Run `python compute/report.py` from the package root. Each row in `jl2.csv` represents one start of a single-GPU job. The table covers layout generation, two probe rounds and the final batch of the second experiment. It excludes earlier work reused by that experiment and subsequent S1 and S2 jobs. The attempt index follows start order. A shared training or rollout job is charged in full to each requesting search for the per-search comparison. A flow-matching job (`fm=1`) is divided among searches. The total counts each job once.
+
+The paper counts successful jobs only. These 198 jobs used 236 GPU hours. Successful probes in rounds 1 and 2 cost 13.1 to 14.6 GPU hours per CHEF search and 34.2 to 49.6 per random search, a ratio of 33.0%, reported as about a third.
+
+The original report matched starts to finishes within each queue session. Those 205 pairs, including retries, give 236.75 GPU hours and 30.1%. A restart left nine starts without matching ends in the same session. Their separate job logs show five successes and four failures. The additional rows use the last log modification time minus the start time, in seconds, marked `log_mtime`. These durations are approximate, and five of them enter the paper's count. All 214 attempts give 260.32 GPU hours and 34.4%. The program prints the three accountings and checks the paper's values. Machine paths, hardware identifiers and raw scheduler commands are omitted.

@@ -1,0 +1,24 @@
+[project]
+name = "aprpt"
+license = {file = "LICENSE"}
+readme = "README.md"
+version = "0.0.1"
+description = "CHEF policy post-training, retention probes and LIBERO evaluation"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+training = ["lerobot[pi,libero,peft]==0.6.1", "numpy==2.2.6", "mujoco==3.8.1", "robosuite==1.4.0", "hf-libero==0.1.4", "peft==0.21.2", "safetensors==0.8.0", "torch==2.11.0", "torchcodec==0.11.1", "torchvision==0.26.0", "transformers==5.5.4", "accelerate==1.15.0", "datasets==4.8.5", "pyarrow==26.0.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["gpu: needs a CUDA device and the study assets"]

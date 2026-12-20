@@ -1,0 +1,245 @@
+{
+ "replay_fraction": 0.2,
+ "tasks": {
+  "libero_spatial_swap_0": {
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "kind": "kept",
+   "frames": 3000,
+   "scripted": false,
+   "tiers": {
+    "a": [
+     [
+      "libero_spatial",
+      0
+     ]
+    ],
+    "b": [
+     [
+      "libero_spatial",
+      2
+     ],
+     [
+      "libero_spatial",
+      3
+     ]
+    ],
+    "c": [
+     [
+      "libero_goal",
+      8
+     ]
+    ],
+    "d": [
+     [
+      "libero_goal",
+      7
+     ]
+    ]
+   },
+   "primary_tie": "both",
+   "short_arm_steps": "task_F",
+   "replay_suites": [
+    "libero_object",
+    "libero_10"
+   ],
+   "replay_exclude": [
+    "libero_10:2",
+    "libero_10:8"
+   ],
+   "trajectory": true,
+   "positive_control": false,
+   "primaries": [
+    "guided3"
+   ],
+   "primary": "guided3",
+   "execution_gain": {
+    "retarget3": 0.52,
+    "guided3": 0.58
+   },
+   "successes": {
+    "retarget3": 93,
+    "guided3": 99,
+    "student": 41
+   },
+   "snapshots": 100
+  },
+  "libero_goal_swap_1": {
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "kind": "kept",
+   "frames": 3000,
+   "scripted": true,
+   "tiers": {
+    "a": [
+     [
+      "libero_goal",
+      1
+     ]
+    ],
+    "b": [
+     [
+      "libero_goal",
+      8
+     ],
+     [
+      "libero_goal",
+      4
+     ]
+    ],
+    "c": [
+     [
+      "libero_spatial",
+      0
+     ]
+    ],
+    "d": [
+     [
+      "libero_10",
+      5
+     ]
+    ]
+   },
+   "primary_tie": "both",
+   "short_arm_steps": "task_F",
+   "replay_suites": [
+    "libero_object"
+   ],
+   "replay_exclude": [
+    "libero_10:2",
+    "libero_10:8"
+   ],
+   "primaries": [
+    "guided3"
+   ],
+   "primary": "guided3",
+   "execution_gain": {
+    "retarget3": 0.1,
+    "guided3": 0.62
+   },
+   "successes": {
+    "retarget3": 22,
+    "guided3": 74,
+    "student": 12
+   },
+   "snapshots": 100
+  },
+  "libero_object_swap_0": {
+   "suite": "libero_object_swap",
+   "task": 0,
+   "kind": "kept",
+   "frames": 3000,
+   "scripted": false,
+   "tiers": {
+    "a": [
+     [
+      "libero_object",
+      0
+     ]
+    ],
+    "b": [
+     [
+      "libero_object",
+      1
+     ],
+     [
+      "libero_object",
+      3
+     ]
+    ],
+    "c": [
+     [
+      "libero_goal",
+      8
+     ]
+    ],
+    "d": [
+     [
+      "libero_goal",
+      7
+     ]
+    ]
+   },
+   "primary_tie": "both",
+   "short_arm_steps": "task_F",
+   "replay_suites": [
+    "libero_10"
+   ],
+   "replay_exclude": [
+    "libero_10:0",
+    "libero_10:1",
+    "libero_10:2",
+    "libero_10:7",
+    "libero_10:8"
+   ],
+   "primaries": [
+    "retarget3"
+   ],
+   "primary": "retarget3",
+   "execution_gain": {
+    "retarget3": 0.67,
+    "guided3": 0.44
+   },
+   "successes": {
+    "retarget3": 86,
+    "guided3": 63,
+    "student": 19
+   },
+   "snapshots": 100
+  },
+  "libero_spatial_swap_7": {
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "kind": "qc",
+   "frames": 3000,
+   "scripted": true,
+   "tiers": {
+    "a": [
+     [
+      "libero_spatial",
+      7
+     ]
+    ],
+    "b": [
+     [
+      "libero_spatial",
+      2
+     ],
+     [
+      "libero_spatial",
+      3
+     ]
+    ],
+    "c": [
+     [
+      "libero_goal",
+      8
+     ]
+    ],
+    "d": [
+     [
+      "libero_goal",
+      7
+     ]
+    ]
+   },
+   "primary_tie": "always_both",
+   "short_arm_steps": "task_F",
+   "primaries": [
+    "retarget3",
+    "guided3"
+   ],
+   "primary": "both",
+   "execution_gain": {
+    "retarget3": 0.9,
+    "guided3": 0.97
+   },
+   "successes": {
+    "retarget3": 90,
+    "guided3": 97,
+    "student": 0
+   },
+   "snapshots": 100
+  }
+ }
+}

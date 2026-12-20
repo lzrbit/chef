@@ -1,0 +1,118 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.052,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00041,
+     "steps_mult": 2.4
+    },
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "rep20",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00019,
+     "steps_mult": 3.0
+    },
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.00026,
+     "steps_mult": 2.4
+    },
+    "why": "随机搜索",
+    "by": "random"
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": 2.6,
+     "alpha": 0.62,
+     "lr": 0.00013,
+     "steps_mult": 1.7
+    },
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": null,
+     "alpha": 1.0,
+     "lr": 0.0005,
+     "steps_mult": 2.9
+    },
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 0.0,
+     "tau0": 0.32,
+     "alpha": 0.14,
+     "lr": 0.00013,
+     "steps_mult": 2.1
+    },
+    "why": "随机搜索",
+    "by": "random"
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.0,
+     "tau0": 0.13,
+     "alpha": 0.23,
+     "lr": 0.00014,
+     "steps_mult": 1.6
+    },
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "mixF",
+     "lam": 1.6,
+     "tau0": 0.85,
+     "alpha": 0.25,
+     "lr": 0.00011,
+     "steps_mult": 1.8
+    },
+    "why": "随机搜索",
+    "by": "random"
+   },
+   {
+    "config": {
+     "data": "p",
+     "lam": 0.37,
+     "tau0": 5.8,
+     "alpha": 1.0,
+     "lr": 0.00016,
+     "steps_mult": 2.9
+    },
+    "why": "随机搜索",
+    "by": "random"
+   }
+  ]
+ }
+}

@@ -1,0 +1,3 @@
+# Explicit EGL device selection, using the same Python device enumerator as the experiments.
+egl-probe ; sys_platform == 'never'
+hf-egl-probe @ file://@REPO@/scripts/setup/hf_egl_probe_stub

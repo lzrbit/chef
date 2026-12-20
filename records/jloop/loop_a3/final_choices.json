@@ -1,0 +1,113 @@
+{
+ "tasks": {
+  "libero_spatial_swap_0": [
+   {
+    "data": "p",
+    "lam": 0.1,
+    "tau0": null,
+    "alpha": 0.7,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   }
+  ],
+  "libero_goal_swap_1": [
+   {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.6,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   }
+  ],
+  "libero_object_swap_0": [
+   {
+    "data": "mixF",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   }
+  ]
+ },
+ "agent": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.1,
+    "tau0": null,
+    "alpha": 0.7,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   },
+   "arm": "je65841fc",
+   "text": "p + kl 0.1 · lr 3e-04 × 2 steps · alpha 0.7",
+   "reason": "配置 10 的学习代理为 +73，比已测最佳的 +82 低 9 个百分点，满足最多低 10 个点的筛选条件。在满足条件的配置中，它的遗忘代理 ΔL 最小（0.6103），因此选择它做正式训练；实际收益仍需由两个新种子的结果验证。"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.6,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jbceb82cd",
+   "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.6",
+   "reason": "学习代理最佳为 +52，因此允许的下限是 +42；按探针点估计，只有配置 11 满足学习收益约束。其 rep20 回放与 alpha=0.6 缩放组合的遗忘代理 ΔL 为 0.0445，在保留最高学习收益的同时，预计遗忘较小。"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "mixF",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   },
+   "arm": "j258d371f",
+   "text": "mixF · lr 3e-04 × 2 steps",
+   "reason": "最高学习代理为+23，因此允许的最低值为+13，按现有探针结果只有7号满足约束。10号虽然ΔL更低，但学习代理为+12，比最佳低11个百分点，超过允许的10点差距。"
+  }
+ },
+ "rule": {
+  "libero_spatial_swap_0": {
+   "config": {
+    "data": "p",
+    "lam": 0.1,
+    "tau0": null,
+    "alpha": 0.7,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   },
+   "arm": "je65841fc",
+   "text": "p + kl 0.1 · lr 3e-04 × 2 steps · alpha 0.7"
+  },
+  "libero_goal_swap_1": {
+   "config": {
+    "data": "rep20",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 0.6,
+    "lr": 0.0001,
+    "steps_mult": 1.0
+   },
+   "arm": "jbceb82cd",
+   "text": "rep20 · lr 1e-04 × 1 steps · alpha 0.6"
+  },
+  "libero_object_swap_0": {
+   "config": {
+    "data": "mixF",
+    "lam": 0.0,
+    "tau0": null,
+    "alpha": 1.0,
+    "lr": 0.0003,
+    "steps_mult": 2.0
+   },
+   "arm": "j258d371f",
+   "text": "mixF · lr 3e-04 × 2 steps"
+  }
+ }
+}
